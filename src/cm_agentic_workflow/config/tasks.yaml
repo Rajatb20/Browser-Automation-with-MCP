@@ -1,0 +1,24 @@
+create_workflow_steps_with_data:
+  description: >
+    Using the runbrowser tool follow the steps carefully, make sure you call the tool properly
+  expected_output: >
+    following the workflow steps by calling the run_browser_use_tool
+  agent: healthcare_professional
+
+# edit_referral_task:
+#   description: >
+#     Extract following data from knowledge sources: referral_id, mrn, ssn, address1, address2, city, state, work_phone.
+#     Now using above data and workflow_type as "edit_referral", invoke "Run Browser Use Tool" to edit the referral details.
+#     After the task is completed, the system should return the values entered in json format.
+#   expected_output: >
+#     JSON output with values entered.
+#   agent: healthcare_professional
+
+# extract_financial_data:
+#   description: >
+#     Extract following data from knowledge sources: referral_id, mrn, ssn, address1, address2, city, state, work_phone.
+#     Now using above data and workflow_type as "extract_financial", invoke "Run Browser Use Tool" to extract the financial details.
+#     After the task is completed, the system should return the financial details in json format.
+#   expected_output: >
+#     JSON output with financial details.
+#   agent: healthcare_professional
